@@ -334,3 +334,15 @@ footer {
     border-radius: 8px;
     padding: 4px;
 }
+
+.company-credit {
+    display: block;
+    margin-top: 6px;
+    font-size: 11px;
+    line-height: 1.45;
+    letter-spacing: normal;
+    overflow-wrap: anywhere;
+}
+.company-credit strong {
+    font-weight: 600;
+}
